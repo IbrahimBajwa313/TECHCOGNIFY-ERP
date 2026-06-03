@@ -24,6 +24,7 @@ const nav = [
   { href: "/customers", label: "Customers", icon: Users },
   { href: "/quotations", label: "Quotations", icon: FileText },
   { href: "/inventory", label: "Inventory", icon: Store },
+  { href: "/alerts", label: "Alerts", icon: Bell },
   { href: "/attendance", label: "Attendance", icon: Fingerprint },
   { href: "/expenses", label: "Expenses", icon: Wallet },
   { href: "/documents", label: "Documents", icon: FolderOpen },

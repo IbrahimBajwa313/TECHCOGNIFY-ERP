@@ -361,10 +361,10 @@ export default function DashboardPage() {
             </ul>
             <div className="border-t border-tc-border/60 px-5 py-3">
               <Link
-                href="/inventory"
+                href="/alerts"
                 className="text-xs font-medium text-tc-deep hover:text-tc-mint"
               >
-                View inventory →
+                View all alerts →
               </Link>
             </div>
           </Card>
